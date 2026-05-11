@@ -1,4 +1,5 @@
 <?php
+//Repositorio 2
 $servidor = "localhost";
 $usuario = "root";
 $contrasena = "";
